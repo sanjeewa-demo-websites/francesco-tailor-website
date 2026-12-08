@@ -1,0 +1,14 @@
+.page { padding-block: clamp(24px, 4vw, 48px) var(--section-space); }
+.breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; color: var(--muted); font-size: 13px; }
+.breadcrumb a:hover { text-decoration: underline; }
+.intro { max-width: 760px; padding-block: clamp(38px, 6vw, 80px) clamp(28px, 4vw, 52px); }
+.intro h1, .missing h1 { font-size: clamp(3.25rem, 7vw, 6.5rem); margin-block: 14px 20px; }
+.intro > p:last-child, .missing > p:not(:first-child) { max-width: 620px; font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: var(--muted); }
+.content { max-width: 760px; border-top: 1px solid var(--line); padding-top: 30px; }
+.content section { margin-block: 32px; }
+.content h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 14px; }
+.content section p + p { margin-top: 12px; }
+.content p { color: var(--muted); }
+.notice { border-left: 2px solid var(--brass); background: #eee8de; padding: 20px 24px; color: var(--heritage); font-size: 15px; }
+.missing { padding-block: var(--section-space); max-width: 800px; min-height: 380px; }
+.actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-top: 30px; }

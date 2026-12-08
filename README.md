@@ -4,14 +4,21 @@ An independent, unofficial website concept for a Soho tailoring studio. This is 
 
 ## Development
 
+Use Node.js 20.9 or newer (verified with Node.js 24.22.3).
+
 ```sh
 npm ci --include=dev
 npm run dev
-npm run lint
-npm run build
 ```
 
-Open http://localhost:3000.
+Open http://localhost:3000. Stop the development server before testing the production build.
+
+```sh
+npm run lint
+npm run build
+npx tsc --noEmit
+npm start
+```
 
 ## Foundation
 
@@ -49,13 +56,34 @@ The dedicated `/contact` page offers service selection (including preselection f
 
 ## Quality assurance
 
-- Production build, ESLint and TypeScript checks pass. All five routes are statically prerendered.
-- Chromium browser tests across 320, 360, 390, 480, 768, 1024, 1101, 1280, 1440 and 1920px found no horizontal overflow or failed images on any of the five pages.
+- Production build, ESLint and TypeScript checks pass. All six content routes and the custom not-found page are statically prerendered.
+- Chromium browser tests across 320, 360, 390, 480, 768, 1024, 1101, 1280, 1440 and 1920px found no horizontal overflow or failed images on any of the five main pages (Chat 9).
 - Automated axe scans at 390px and 1440px reported no violations in the tested WCAG 2.0/2.1/2.2 A/AA and best-practice rules. This is not a full accessibility certification.
 - Keyboard skip link, mobile menu, Escape/focus restoration, logo navigation, viewport changes, FAQ disclosures, service preselection, form validation, local draft generation, clipboard and manual-copy fallback were tested. No enquiry POST requests were made.
 - Page titles, descriptions, internal links, image alternative text and responsive image markup were checked. The eight source photographs total approximately 1.1 MB; hero images are preloaded and subsequent images lazy-load.
 - Vector arrows and stars render independently of font glyph availability; link accessible names match visible labels.
 
-## Next
+- Final release regression (Chat 10): all six content routes and the branded 404 passed HTTP status, headers, image loading, single-heading, noindex and overflow checks at 320, 390, 768, 1280, 1440 and 1920px. The new privacy and 404 pages passed axe scans at 390px and 1440px. Privacy navigation, contact draft generation without a POST, and recovery from an unknown URL passed.
 
-Complete the privacy page, final release preparation and deployment checklist. Keep the concept noindex until approved; verify the business details and actual enquiry channel with the owner before commercial launch.
+## Privacy and error pages
+
+The `/privacy` page explains the client-only draft workflow, absence of installed analytics or advertising trackers, potential host request logging and external links. It is the demonstration's privacy information, not the real shop's privacy notice. Its link is in the shared footer. Unknown routes render a branded 404 page with recovery links.
+
+## Deployment readiness
+
+The app is prepared for a Next.js-compatible Node.js host. Use the lockfile with `npm ci --include=dev` during builds, run `npm run build` and use `npm start` on a self-hosted Node server. The application uses Next.js image optimisation and HTTP headers; do not simply upload a static export. There are no required application secrets or database variables for the current demo.
+
+The demo sends `X-Robots-Tag: noindex, nofollow` in addition to the metadata robots directive. It sets MIME sniffing, referrer and unused device-permission restrictions and removes the framework identification header. Noindex is not access control; use a private or password-protected preview if public access is not intended.
+
+### Before publishing or converting the concept into the official site
+
+- [ ] Obtain the shop owner's permission to use the business identity, imagery, listing details and site content.
+- [ ] Verify the current services, address, phone, opening hours, listing rating, social link, pricing and turnaround policies.
+- [ ] Replace illustrative photos with approved shop photography where appropriate.
+- [ ] Agree on the actual enquiry workflow. Connect and test a verified delivery channel only if requested; do not label draft preparation as a confirmed booking.
+- [ ] Review the actual hosting and enquiry data practices and publish the appropriate privacy information before collecting customer data.
+- [ ] Choose a Next.js-compatible host, configure HTTPS and the approved domain, and verify image optimisation and response headers.
+- [ ] Test the deployed site on representative mobile devices and browsers, including Safari and Firefox.
+- [ ] Keep noindex enabled for the unofficial concept; only remove both the metadata and HTTP directives when an official launch is authorised. Configure canonical URLs and sitemap for that approved domain.
+
+No deployment or live enquiry integration has been performed.

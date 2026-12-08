@@ -18,7 +18,10 @@ export function SiteFooter() {
         </div>
         <div className="footer-bottom">
           <p className="concept-notice">{site.conceptNotice}</p>
-          <a className="back-to-top" href="#top">Back to top <ArrowIcon direction="up" /></a>
+          <div className="footer-meta-links">
+            <Link href="/privacy">Privacy information</Link>
+            <a className="back-to-top" href="#top">Back to top <ArrowIcon direction="up" /></a>
+          </div>
         </div>
       </Container>
     </footer>
