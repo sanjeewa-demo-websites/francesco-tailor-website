@@ -21,7 +21,7 @@ export function SiteHeader() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
   return (
-    <header className="site-header">
+    <header id="top" className="site-header">
       <div className="announcement">Independent tailoring <span aria-hidden="true">·</span> Soho, London</div>
       <Container className="header-inner">
         <Wordmark />

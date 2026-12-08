@@ -1,14 +1,24 @@
+import Link from "next/link";
 import { Container } from "@/components/ui/container";
 import { Wordmark } from "./wordmark";
-import { site } from "@/lib/site";
+import { navigation, site } from "@/lib/site";
 
 export function SiteFooter() {
   return (
     <footer className="site-footer">
-      <Container className="footer-inner">
-        <Wordmark />
-        <div><p>{site.address}</p><p>Soho, London</p></div>
-        <p className="concept-notice">{site.conceptNotice}</p>
+      <Container>
+        <div className="footer-main">
+          <div className="footer-brand"><Wordmark /><p>Considered tailoring, alterations and garment care in the heart of Soho.</p></div>
+          <nav className="footer-navigation" aria-label="Footer navigation">
+            <h2>Explore</h2>
+            <div>{navigation.filter((item) => item.href !== "/").map((item) => <Link key={item.href} href={item.href}>{item.label}</Link>)}</div>
+          </nav>
+          <div className="footer-contact"><h2>Visit</h2><address>{site.address}</address><a href={site.phoneHref}>{site.phone}</a><a href={site.instagramUrl}>Instagram <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div className="footer-bottom">
+          <p className="concept-notice">{site.conceptNotice}</p>
+          <a className="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+        </div>
       </Container>
     </footer>
   );

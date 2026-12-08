@@ -1,3 +1,4 @@
+import { site } from "@/lib/site";
 import { Container } from "@/components/ui/container";
 
 export function HomeTrust() {
@@ -6,7 +7,7 @@ export function HomeTrust() {
       <Container className="trust-grid">
         <div className="trust-item">
           <span className="trust-icon trust-stars" aria-hidden="true">★★★★★</span>
-          <div><p className="trust-title">5.0 customer rating</p><p className="trust-detail">Google listing, December 2026</p></div>
+          <div><p className="trust-title">{site.rating} customer rating</p><p className="trust-detail">Google listing, {site.referenceDate}</p></div>
         </div>
         <div className="trust-item">
           <span className="trust-icon"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="8" cy="23" r="4" stroke="currentColor" strokeWidth="1.4"/><circle cx="24" cy="23" r="4" stroke="currentColor" strokeWidth="1.4"/><path d="m11 20 14-15M21 20 7 5M16 14l0 1" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round"/></svg></span>

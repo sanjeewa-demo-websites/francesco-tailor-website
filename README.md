@@ -23,6 +23,14 @@ Open http://localhost:3000.
 - No database, CMS, booking or payment integration; no live submissions.
 - The concept is explicitly labelled and marked noindex pending owner approval.
 
+## Homepage
+
+The complete homepage includes a fitting hero, trust strip, services, studio introduction,
+three-step process, illustrative work gallery, public-review summary, quotation guidance,
+native FAQ disclosures and visit information. The business reference details live in
+`src/lib/site.ts`; the rating is a December 2026 snapshot, not a live feed.
+All imagery is illustrative; obtain owner approval and actual service policies before launch.
+
 ## Next
 
-Replace the foundation introduction and section previews with the full photographic homepage.
+Review the completed homepage across desktop, tablet and mobile and finish the accessibility, performance and deployment checks.
