@@ -19,7 +19,7 @@ Open http://localhost:3000.
 - Libre Caslon Display and DM Sans, served locally through Fontsource.
 - Shared responsive header, footer, wordmark, buttons, container and section headings.
 - Site information in `src/lib/site.ts`.
-- Homepage section anchors are temporary until the dedicated pages are built.
+- Services and pricing link to the dedicated Services page; remaining homepage section anchors are temporary until their pages are built.
 - No database, CMS, booking or payment integration; no live submissions.
 - The concept is explicitly labelled and marked noindex pending owner approval.
 
@@ -31,6 +31,10 @@ native FAQ disclosures and visit information. The business reference details liv
 `src/lib/site.ts`; the rating is a December 2026 snapshot, not a live feed.
 All imagery is illustrative; obtain owner approval and actual service policies before launch.
 
+## Services
+
+The dedicated `/services` page presents three service categories, garment-specific examples, fitting guidance, quotation steps, FAQs and contact links. The homepage and shared navigation use the same service data and route. Pricing remains assessment-based, not an invented rate card.
+
 ## Next
 
-Build the dedicated Services page next. Homepage typography, quotation CTA, section spacing, tablet layouts and narrow-screen layouts have been refined. Full browser-based visual and interaction checks remain part of the final quality assurance stage.
+Build the Our Work page. Full browser-based visual and interaction checks remain part of the final quality assurance stage.

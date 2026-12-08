@@ -20,8 +20,8 @@ export const site = {
 
 export const navigation = [
   { label: "Home", href: "/" },
-  { label: "Services", href: "/#services" },
-  { label: "Pricing", href: "/#pricing" },
+  { label: "Services", href: "/services" },
+  { label: "Pricing", href: "/services#pricing" },
   { label: "Our work", href: "/#work" },
   { label: "About", href: "/#about" },
   { label: "Contact", href: "/#contact" },
