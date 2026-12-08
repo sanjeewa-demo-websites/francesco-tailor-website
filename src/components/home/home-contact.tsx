@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Container } from "@/components/ui/container";
 import { site } from "@/lib/site";
 
@@ -10,7 +11,8 @@ export function HomeContact() {
           <h2 id="contact-heading">In the heart<br />of Soho.</h2>
           <p>Bring the clothes you love, the adjustments you have in mind, and any questions about making them fit a little better.</p>
           <div className="visit-actions">
-            <a className="button-link visit-primary" href={site.directionsUrl}>Get directions <span aria-hidden="true">↗</span></a>
+            <Link className="button-link visit-primary" href="/contact#enquiry">Prepare an enquiry <span aria-hidden="true">↗</span></Link>
+            <a className="button-link visit-secondary" href={site.directionsUrl}>Get directions <span aria-hidden="true">↗</span></a>
             <a className="button-link visit-secondary" href={site.phoneHref}>Call the shop <span aria-hidden="true">↗</span></a>
           </div>
         </div>

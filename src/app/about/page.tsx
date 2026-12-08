@@ -31,7 +31,7 @@ export default function AboutPage() {
               <h1 id="about-title">Tailoring with a <em>personal touch.</em></h1>
               <p className={styles.lead}>Good clothes deserve to be worn, loved and looked after. A little care and a considered fit can change the way you feel in them.</p>
               <div className={styles.actions}>
-                <ButtonLink href="/#contact">Visit the studio <span aria-hidden="true">↗</span></ButtonLink>
+                <ButtonLink href="/contact#visit">Visit the studio <span aria-hidden="true">↗</span></ButtonLink>
                 <Link className="text-link" href="/services">Explore services <span aria-hidden="true">↗</span></Link>
               </div>
             </div>
@@ -105,7 +105,7 @@ export default function AboutPage() {
           <div className={styles.visitDetails}>
             <address>{site.name}<br />{site.address}<br />United Kingdom</address>
             <a href={site.directionsUrl} className="button-link visit-primary">Get directions <span aria-hidden="true">↗</span></a>
-            <Link href="/#contact" className="button-link visit-secondary">Contact & opening hours <span aria-hidden="true">↗</span></Link>
+            <Link href="/contact#visit" className="button-link visit-secondary">Contact & opening hours <span aria-hidden="true">↗</span></Link>
           </div>
         </Container>
       </section>

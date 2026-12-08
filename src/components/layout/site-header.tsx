@@ -30,7 +30,7 @@ export function SiteHeader() {
         <nav className="desktop-nav" aria-label="Main navigation">
           {navigation.map((item) => <Link key={item.href} href={item.href} aria-current={pathname === item.href ? "page" : undefined}>{item.label}</Link>)}
         </nav>
-        <ButtonLink href="/#contact" className="desktop-cta">Request a quote <span aria-hidden="true">↗</span></ButtonLink>
+        <ButtonLink href="/contact#enquiry" className="desktop-cta">Request a quote <span aria-hidden="true">↗</span></ButtonLink>
         <button ref={trigger} type="button" className="menu-toggle" aria-expanded={open} aria-controls="mobile-navigation" aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen(!open)}>
           <span>{open ? "Close" : "Menu"}</span>
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -41,7 +41,7 @@ export function SiteHeader() {
       <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile navigation" hidden={!open}>
         <Container>
           {navigation.map((item) => <Link key={item.href} href={item.href} aria-current={pathname === item.href ? "page" : undefined} onClick={() => setOpen(false)}>{item.label}</Link>)}
-          <Link href="/#contact" className="button-link button-link--primary mobile-quote" onClick={() => setOpen(false)}>Request a quote <span aria-hidden="true">↗</span></Link>
+          <Link href="/contact#enquiry" className="button-link button-link--primary mobile-quote" onClick={() => setOpen(false)}>Request a quote <span aria-hidden="true">↗</span></Link>
         </Container>
       </nav>
     </header>

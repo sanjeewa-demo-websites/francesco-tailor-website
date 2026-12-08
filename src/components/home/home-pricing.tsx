@@ -15,7 +15,7 @@ export function HomePricing() {
           <p className="eyebrow">A FAIR APPROACH TO PRICING</p>
           <h2 id="pricing-heading">Every garment is different.</h2>
           <p>The fabric, construction and complexity of an alteration all make a difference. A personal assessment is the best way to confirm the work and receive an accurate quotation.</p>
-          <ButtonLink href="#contact">Ask for a quotation <span aria-hidden="true">↗</span></ButtonLink>
+          <ButtonLink href="/contact#enquiry">Ask for a quotation <span aria-hidden="true">↗</span></ButtonLink>
         </div>
         <div className="pricing-list">
           {groups.map((group) => <div className="pricing-row" key={group.title}><div><h3>{group.title}</h3><p>{group.details}</p></div><span>On assessment</span></div>)}

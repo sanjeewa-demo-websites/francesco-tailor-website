@@ -82,7 +82,7 @@ export default function OurWorkPage() {
         <Container className={styles.contactGrid}>
           <div><p className="eyebrow">START WITH A CONVERSATION</p><h2 id="work-contact">Something in your wardrobe needs a better fit?</h2><p>Tell the tailor what you have in mind and discuss the right approach for your garment.</p></div>
           <div className={styles.actions}>
-            <Link href="/#contact" className="button-link visit-primary">Request a quote <span aria-hidden="true">↗</span></Link>
+            <Link href="/contact#enquiry" className="button-link visit-primary">Request a quote <span aria-hidden="true">↗</span></Link>
             <Link href="/services#pricing" className="button-link visit-secondary">How quotations work <span aria-hidden="true">↗</span></Link>
           </div>
         </Container>
