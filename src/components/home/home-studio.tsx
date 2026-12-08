@@ -7,7 +7,7 @@ export function HomeStudio() {
     <section id="about" className="home-studio" aria-labelledby="studio-heading">
       <Container className="studio-grid">
         <figure className="studio-figure">
-          <div className="studio-image"><Image src="/images/studio.webp" alt="Illustrative interior of an independent tailoring workshop with a sewing machine and hanging jackets" fill sizes="(max-width: 760px) 100vw, 50vw" /></div>
+          <div className="studio-image"><Image src="/images/studio.webp" alt="Illustrative interior of an independent tailoring workshop with a sewing machine and hanging jackets" fill sizes="(max-width: 900px) 100vw, 50vw" /></div>
           <figcaption>Illustrative studio photograph</figcaption>
         </figure>
         <div className="studio-copy">

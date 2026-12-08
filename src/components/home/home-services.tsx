@@ -22,7 +22,7 @@ export function HomeServices() {
           {services.map((service) => (
             <article key={service.number} className="service-card">
               <div className="service-image">
-                <Image src={service.image} alt={service.alt} fill sizes="(max-width: 680px) 100vw, (max-width: 1100px) 33vw, 420px" />
+                <Image src={service.image} alt={service.alt} fill sizes="(max-width: 680px) 100vw, (max-width: 900px) 40vw, (max-width: 1440px) 33vw, 440px" />
                 <span className="service-number">{service.number}</span>
               </div>
               <div className="service-copy">

@@ -11,14 +11,14 @@ export function HomeHero() {
           <h1 id="home-heading">Good clothes<br className="hero-break" /> deserve a<br className="hero-break" /> <em>better fit.</em></h1>
           <p className="hero-description">Expert alterations, careful repairs and personal tailoring. Make the clothes you love feel like they were made for you.</p>
           <div className="hero-actions">
-            <ButtonLink href="#services">Explore our services <span aria-hidden="true">↗</span></ButtonLink>
-            <a className="text-link" href="#contact">Visit our Soho studio <span aria-hidden="true">↗</span></a>
+            <ButtonLink href="#contact">Request a quote <span aria-hidden="true">↗</span></ButtonLink>
+            <a className="text-link" href="#services">Explore services <span aria-hidden="true">↗</span></a>
           </div>
-          <p className="hero-location"><span aria-hidden="true" className="location-pin"><svg viewBox="0 0 20 20" fill="none"><path d="M15.5 8c0 4-5.5 8-5.5 8S4.5 12 4.5 8a5.5 5.5 0 1 1 11 0Z" stroke="currentColor" strokeWidth="1.3"/><circle cx="10" cy="8" r="1.8" stroke="currentColor" strokeWidth="1.3"/></svg></span> 46 Berwick Street, London</p>
+          <a className="hero-location" href="#contact"><span aria-hidden="true" className="location-pin"><svg viewBox="0 0 20 20" fill="none"><path d="M15.5 8c0 4-5.5 8-5.5 8S4.5 12 4.5 8a5.5 5.5 0 1 1 11 0Z" stroke="currentColor" strokeWidth="1.3"/><circle cx="10" cy="8" r="1.8" stroke="currentColor" strokeWidth="1.3"/></svg></span> 46 Berwick Street, London</a>
         </div>
         <figure className="hero-figure">
           <div className="hero-image">
-            <Image src="/images/hero.webp" alt="Illustrative photograph of a tailor carefully adjusting a wool suit jacket by hand" fill preload sizes="(max-width: 760px) 100vw, (max-width: 1440px) 55vw, 760px" />
+            <Image src="/images/hero.webp" alt="Illustrative photograph of a tailor carefully adjusting a wool suit jacket by hand" fill preload sizes="(max-width: 900px) 100vw, (max-width: 1440px) 55vw, 760px" />
           </div>
           <figcaption><span>THE ART OF A BETTER FIT</span><span>F / T — LONDON</span></figcaption>
         </figure>

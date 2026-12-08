@@ -5,7 +5,7 @@ An independent, unofficial website concept for a Soho tailoring studio. This is 
 ## Development
 
 ```sh
-npm ci
+npm ci --include=dev
 npm run dev
 npm run lint
 npm run build
@@ -33,4 +33,4 @@ All imagery is illustrative; obtain owner approval and actual service policies b
 
 ## Next
 
-Review the completed homepage across desktop, tablet and mobile and finish the accessibility, performance and deployment checks.
+Build the dedicated Services page next. Homepage typography, quotation CTA, section spacing, tablet layouts and narrow-screen layouts have been refined. Full browser-based visual and interaction checks remain part of the final quality assurance stage.

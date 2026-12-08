@@ -18,7 +18,7 @@ export function HomeWork() {
         <div className="work-grid">
           {work.map((item) => (
             <figure className="work-item" key={item.src}>
-              <div className="work-image"><Image src={item.src} alt={item.alt} fill sizes="(max-width: 680px) 100vw, (max-width: 1100px) 33vw, 420px" /></div>
+              <div className="work-image"><Image src={item.src} alt={item.alt} fill sizes="(max-width: 680px) 100vw, (max-width: 900px) 33vw, (max-width: 1440px) 36vw, 480px" /></div>
               <figcaption><p className="work-category">{item.category}</p><h3>{item.title}</h3></figcaption>
             </figure>
           ))}
