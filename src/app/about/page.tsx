@@ -1,3 +1,4 @@
+import { ArrowIcon, RatingStars } from "@/components/ui/icons";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -31,8 +32,8 @@ export default function AboutPage() {
               <h1 id="about-title">Tailoring with a <em>personal touch.</em></h1>
               <p className={styles.lead}>Good clothes deserve to be worn, loved and looked after. A little care and a considered fit can change the way you feel in them.</p>
               <div className={styles.actions}>
-                <ButtonLink href="/contact#visit">Visit the studio <span aria-hidden="true">↗</span></ButtonLink>
-                <Link className="text-link" href="/services">Explore services <span aria-hidden="true">↗</span></Link>
+                <ButtonLink href="/contact#visit">Visit the studio <ArrowIcon /></ButtonLink>
+                <Link className="text-link" href="/services">Explore services <ArrowIcon /></Link>
               </div>
             </div>
             <figure className={styles.heroFigure}>
@@ -54,7 +55,7 @@ export default function AboutPage() {
           <div className={styles.storyCopy}>
             <p>{site.name} is an independent tailoring shop listed at {site.address}. The focus of this website concept is straightforward: help customers find the right alteration or repair and know what to expect before visiting.</p>
             <p>Whether it is a jacket that needs a closer fit, a trouser hem that needs finishing or a favourite garment in need of repair, start by discussing what you would like to change.</p>
-            <Link className="text-link" href="/our-work">A closer look at the craft <span aria-hidden="true">↗</span></Link>
+            <Link className="text-link" href="/our-work">A closer look at the craft <ArrowIcon /></Link>
           </div>
         </Container>
       </section>
@@ -85,10 +86,10 @@ export default function AboutPage() {
             <p className="eyebrow">A LOCAL REPUTATION</p>
             <h2 id="reputation-title">Good work speaks for itself.</h2>
             <p className={styles.bodyCopy}>Choosing a tailor is a personal decision. Public reviews can help you get a sense of other customers’ experiences before you visit.</p>
-            <a href={site.mapsUrl} className="text-link">Read public Google reviews <span aria-hidden="true">↗</span></a>
+            <a href={site.mapsUrl} className="text-link">Read public Google reviews <ArrowIcon /></a>
           </div>
           <div className={styles.ratingPanel}>
-            <div className={styles.ratingRow}><span className={styles.ratingNumber}>{site.rating}</span><div><p className={styles.stars} aria-label={`${site.rating} out of 5 stars`}>★★★★★</p><p>Google rating</p></div></div>
+            <div className={styles.ratingRow}><span className={styles.ratingNumber}>{site.rating}</span><div><div className={styles.stars}><RatingStars /></div><p>Google rating</p></div></div>
             <p className={styles.reviewCount}>{site.reviewCount} reviews</p>
             <p className={styles.ratingNote}>From the supplied business listing snapshot, {site.referenceDate}. Ratings and review counts may change.</p>
           </div>
@@ -104,8 +105,8 @@ export default function AboutPage() {
           </div>
           <div className={styles.visitDetails}>
             <address>{site.name}<br />{site.address}<br />United Kingdom</address>
-            <a href={site.directionsUrl} className="button-link visit-primary">Get directions <span aria-hidden="true">↗</span></a>
-            <Link href="/contact#visit" className="button-link visit-secondary">Contact & opening hours <span aria-hidden="true">↗</span></Link>
+            <a href={site.directionsUrl} className="button-link visit-primary">Get directions <ArrowIcon /></a>
+            <Link href="/contact#visit" className="button-link visit-secondary">Contact & opening hours <ArrowIcon /></Link>
           </div>
         </Container>
       </section>

@@ -1,3 +1,4 @@
+import { ArrowIcon } from "@/components/ui/icons";
 import Image from "next/image";
 import { Container } from "@/components/ui/container";
 import { ButtonLink } from "@/components/ui/button-link";
@@ -15,7 +16,7 @@ export function HomeStudio() {
           <h2 id="studio-heading">Clothes with a story.<br />Craft with purpose.</h2>
           <p>Good tailoring is about listening, understanding the garment and taking care over the small things that make a meaningful difference.</p>
           <p>Francesco Tailor is an independent alterations shop on Berwick Street in Soho. This concept puts its hands-on service and personal approach at the centre of the experience.</p>
-          <ButtonLink href="/about" variant="outline">Get to know Francesco Tailor <span aria-hidden="true">↗</span></ButtonLink>
+          <ButtonLink href="/about" variant="outline">Get to know Francesco Tailor <ArrowIcon /></ButtonLink>
         </div>
       </Container>
     </section>

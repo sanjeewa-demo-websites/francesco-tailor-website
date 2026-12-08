@@ -1,3 +1,4 @@
+import { ArrowIcon } from "@/components/ui/icons";
 import { Container } from "@/components/ui/container";
 
 const questions = [
@@ -12,7 +13,7 @@ export function HomeFaq() {
   return (
     <section className="home-faq" aria-labelledby="faq-heading">
       <Container className="faq-grid">
-        <div><p className="eyebrow">GOOD TO KNOW</p><h2 id="faq-heading">A few things before you visit.</h2><p className="faq-intro">If you have a specific garment or deadline in mind, the best next step is to speak with the shop.</p><a className="text-link" href="/contact#visit">Contact details <span aria-hidden="true">↗</span></a></div>
+        <div><p className="eyebrow">GOOD TO KNOW</p><h2 id="faq-heading">A few things before you visit.</h2><p className="faq-intro">If you have a specific garment or deadline in mind, the best next step is to speak with the shop.</p><a className="text-link" href="/contact#visit">Contact details <ArrowIcon /></a></div>
         <div className="faq-list">
           {questions.map((item) => (
             <details name="tailor-faq" key={item.question} className="faq-item">

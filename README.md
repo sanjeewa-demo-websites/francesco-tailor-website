@@ -47,6 +47,15 @@ The dedicated `/about` page introduces the shop, its Soho location, the fitting 
 
 The dedicated `/contact` page offers service selection (including preselection from service cards), optional first name and preferred completion date, garment details, native validation, a local enquiry draft and copy action. No message is sent, no information is persisted or collected by a backend, and no appointment is made. The shop phone, map directions, public listing and hours remain available. Actual message delivery and WhatsApp should only be connected with verified business approval.
 
+## Quality assurance
+
+- Production build, ESLint and TypeScript checks pass. All five routes are statically prerendered.
+- Chromium browser tests across 320, 360, 390, 480, 768, 1024, 1101, 1280, 1440 and 1920px found no horizontal overflow or failed images on any of the five pages.
+- Automated axe scans at 390px and 1440px reported no violations in the tested WCAG 2.0/2.1/2.2 A/AA and best-practice rules. This is not a full accessibility certification.
+- Keyboard skip link, mobile menu, Escape/focus restoration, logo navigation, viewport changes, FAQ disclosures, service preselection, form validation, local draft generation, clipboard and manual-copy fallback were tested. No enquiry POST requests were made.
+- Page titles, descriptions, internal links, image alternative text and responsive image markup were checked. The eight source photographs total approximately 1.1 MB; hero images are preloaded and subsequent images lazy-load.
+- Vector arrows and stars render independently of font glyph availability; link accessible names match visible labels.
+
 ## Next
 
-Full website quality assurance: browser-based visual, responsive, accessibility, navigation and interaction checks.
+Complete the privacy page, final release preparation and deployment checklist. Keep the concept noindex until approved; verify the business details and actual enquiry channel with the owner before commercial launch.

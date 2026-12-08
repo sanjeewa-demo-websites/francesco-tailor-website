@@ -1,3 +1,4 @@
+import { ArrowIcon, RatingStars } from "@/components/ui/icons";
 import { Container } from "@/components/ui/container";
 import { site } from "@/lib/site";
 
@@ -14,9 +15,9 @@ export function HomeReputation() {
         <div className="reputation-summary">
           <p className="eyebrow">A LOCAL REPUTATION</p>
           <h2 id="reputation-heading">Good work travels by word of mouth.</h2>
-          <div className="rating-display"><span className="rating-number">{site.rating}</span><div><p className="rating-stars" aria-label="5 out of 5 stars">★★★★★</p><p className="rating-caption">Google rating</p></div></div>
+          <div className="rating-display"><span className="rating-number">{site.rating}</span><div><div className="rating-stars"><RatingStars /></div><p className="rating-caption">Google rating</p></div></div>
           <p className="rating-source">{site.reviewCount} reviews in the supplied listing snapshot · {site.referenceDate}. Current rating and count may change.</p>
-          <a href={site.mapsUrl} className="text-link">Read the public Google reviews <span aria-hidden="true">↗</span></a>
+          <a href={site.mapsUrl} className="text-link">Read the public Google reviews <ArrowIcon /></a>
         </div>
         <div className="reputation-themes">
           <p className="reputation-label">WHAT CUSTOMERS APPRECIATE</p>

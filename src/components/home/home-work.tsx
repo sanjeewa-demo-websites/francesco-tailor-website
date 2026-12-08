@@ -1,3 +1,4 @@
+import { ArrowIcon } from "@/components/ui/icons";
 import Image from "next/image";
 import { Container } from "@/components/ui/container";
 
@@ -16,11 +17,11 @@ export function HomeWork() {
           {work.map((item) => (
             <figure className="work-item" key={item.src}>
               <div className="work-image"><Image src={item.src} alt={item.alt} fill sizes="(max-width: 680px) 100vw, (max-width: 900px) 33vw, (max-width: 1440px) 36vw, 480px" /></div>
-              <figcaption><p className="work-category">{item.category}</p><h3><Link href={`/our-work#${item.id}`}>{item.title} <span aria-hidden="true">↗</span></Link></h3></figcaption>
+              <figcaption><p className="work-category">{item.category}</p><h3><Link href={`/our-work#${item.id}`}>{item.title} <ArrowIcon /></Link></h3></figcaption>
             </figure>
           ))}
         </div>
-        <div className="work-footer"><p className="work-disclosure">Illustrative examples of tailoring craftsmanship, not photographs of commissioned customer work.</p><Link href="/our-work" className="text-link">Explore our work <span aria-hidden="true">↗</span></Link></div>
+        <div className="work-footer"><p className="work-disclosure">Illustrative examples of tailoring craftsmanship, not photographs of commissioned customer work.</p><Link href="/our-work" className="text-link">Explore our work <ArrowIcon /></Link></div>
       </Container>
     </section>
   );

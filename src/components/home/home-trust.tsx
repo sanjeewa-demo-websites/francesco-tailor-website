@@ -1,3 +1,4 @@
+import { RatingStars } from "@/components/ui/icons";
 import { site } from "@/lib/site";
 import { Container } from "@/components/ui/container";
 
@@ -6,7 +7,7 @@ export function HomeTrust() {
     <section className="home-trust" aria-label="Why choose Francesco Tailor">
       <Container className="trust-grid">
         <div className="trust-item">
-          <span className="trust-icon trust-stars" aria-hidden="true">★★★★★</span>
+          <span className="trust-icon trust-stars" aria-hidden="true"><RatingStars /></span>
           <div><p className="trust-title">{site.rating} customer rating</p><p className="trust-detail">Google listing, {site.referenceDate}</p></div>
         </div>
         <div className="trust-item">

@@ -1,3 +1,4 @@
+import { ArrowIcon } from "@/components/ui/icons";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
@@ -45,14 +46,14 @@ export default function ContactPage() {
             <div className={styles.visitBlock}>
               <h3>Find the shop</h3>
               <address>{site.name}<br />{site.address}<br />United Kingdom</address>
-              <a href={site.directionsUrl} className="button-link visit-primary">Get directions <span aria-hidden="true">↗</span></a>
-              <a href={site.mapsUrl} className="visit-link">View Google Maps listing <span aria-hidden="true">↗</span></a>
+              <a href={site.directionsUrl} className="button-link visit-primary">Get directions <ArrowIcon /></a>
+              <a href={site.mapsUrl} className="visit-link">View Google Maps listing <ArrowIcon /></a>
             </div>
             <div className={styles.visitBlock}>
               <h3>Speak with the shop</h3>
               <a href={site.phoneHref} className={styles.phone}>{site.phone}</a>
-              <a href={site.phoneHref} className="button-link visit-secondary">Call the shop <span aria-hidden="true">↗</span></a>
-              <a href={site.instagramUrl} className="visit-link">Instagram <span aria-hidden="true">↗</span></a>
+              <a href={site.phoneHref} className="button-link visit-secondary">Call the shop <ArrowIcon /></a>
+              <a href={site.instagramUrl} className="visit-link">Instagram <ArrowIcon /></a>
             </div>
             <div className={styles.visitBlock}>
               <h3>Listed opening hours</h3>
@@ -67,7 +68,7 @@ export default function ContactPage() {
         <Container>
           <div className={styles.guidanceIntro}>
             <div><p className="eyebrow">BEFORE YOUR VISIT</p><h2 id="guidance-title">Make the most of your fitting.</h2></div>
-            <p>Not sure what you need? Start with the garment itself and a quick conversation. <Link className="text-link" href="/services">Explore the services <span aria-hidden="true">↗</span></Link></p>
+            <p>Not sure what you need? Start with the garment itself and a quick conversation. <Link className="text-link" href="/services">Explore the services <ArrowIcon /></Link></p>
           </div>
           <div className={styles.guidanceGrid}>
             {[

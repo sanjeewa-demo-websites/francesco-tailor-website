@@ -1,3 +1,4 @@
+import { ArrowIcon } from "@/components/ui/icons";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -31,7 +32,7 @@ export default function OurWorkPage() {
           </div>
           <nav className={styles.index} aria-label="Work categories">
             {work.map(item => (
-              <a href={`#${item.id}`} key={item.id}><span aria-hidden="true">{item.number}</span>{item.category}<span className={styles.indexArrow} aria-hidden="true">↓</span></a>
+              <a href={`#${item.id}`} key={item.id}><span aria-hidden="true">{item.number}</span>{item.category}<ArrowIcon direction="down" className={styles.indexArrow} /></a>
             ))}
           </nav>
         </Container>
@@ -60,7 +61,7 @@ export default function OurWorkPage() {
                 <h2 id={`${item.id}-title`}>{item.title}.</h2>
                 <p className={styles.description}>{item.description}</p>
                 <ul className={styles.details} aria-label="Areas of attention">{item.details.map(detail => <li key={detail}>{detail}</li>)}</ul>
-                <Link className="text-link" href={item.serviceHref}>Explore this service <span aria-hidden="true">↗</span></Link>
+                <Link className="text-link" href={item.serviceHref} aria-label={`Explore this service: ${item.category}`}>Explore this service <ArrowIcon /></Link>
               </div>
             </section>
           ))}
@@ -73,7 +74,7 @@ export default function OurWorkPage() {
           <div>
             <p>Before replacing a garment, consider what could be adjusted, repaired or refined. The best approach depends on its fabric, construction and the way you want to wear it.</p>
             <p>Bring your garment along and discuss the possibilities with the tailor.</p>
-            <ButtonLink href="/services" variant="outline">Explore tailoring services <span aria-hidden="true">↗</span></ButtonLink>
+            <ButtonLink href="/services" variant="outline">Explore tailoring services <ArrowIcon /></ButtonLink>
           </div>
         </Container>
       </section>
@@ -82,8 +83,8 @@ export default function OurWorkPage() {
         <Container className={styles.contactGrid}>
           <div><p className="eyebrow">START WITH A CONVERSATION</p><h2 id="work-contact">Something in your wardrobe needs a better fit?</h2><p>Tell the tailor what you have in mind and discuss the right approach for your garment.</p></div>
           <div className={styles.actions}>
-            <Link href="/contact#enquiry" className="button-link visit-primary">Request a quote <span aria-hidden="true">↗</span></Link>
-            <Link href="/services#pricing" className="button-link visit-secondary">How quotations work <span aria-hidden="true">↗</span></Link>
+            <Link href="/contact#enquiry" className="button-link visit-primary">Request a quote <ArrowIcon /></Link>
+            <Link href="/services#pricing" className="button-link visit-secondary">How quotations work <ArrowIcon /></Link>
           </div>
         </Container>
       </section>

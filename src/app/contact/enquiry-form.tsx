@@ -1,5 +1,6 @@
 "use client";
 
+import { ArrowIcon } from "@/components/ui/icons";
 import { useSearchParams } from "next/navigation";
 import { useRef, useState, type FormEvent } from "react";
 import { services } from "@/lib/services";
@@ -78,14 +79,14 @@ function DraftForm({ initialService }: { initialService: string }) {
           <p id="enquiry-help">Describe the garment, the adjustment or repair, and anything important about the fit or deadline. Please avoid sensitive personal information.</p>
         </div>
         {error && <p className={styles.error} role="alert">{error}</p>}
-        <button type="submit" className="button-link button-link--primary">Prepare enquiry <span aria-hidden="true">↗</span></button>
+        <button type="submit" className="button-link button-link--primary">Prepare enquiry <ArrowIcon /></button>
       </form>
       <p role="status" className={styles.status}>{status}</p>
       {draft && (
         <div className={styles.preview}>
           <label htmlFor="enquiry-preview">Your enquiry draft</label>
           <textarea ref={previewRef} id="enquiry-preview" value={draft} readOnly rows={9} />
-          <button type="button" onClick={copyDraft} className="button-link button-link--outline">Copy enquiry <span aria-hidden="true">↗</span></button>
+          <button type="button" onClick={copyDraft} className="button-link button-link--outline">Copy enquiry <ArrowIcon /></button>
         </div>
       )}
     </div>

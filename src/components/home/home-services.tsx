@@ -1,3 +1,4 @@
+import { ArrowIcon } from "@/components/ui/icons";
 import Image from "next/image";
 import { Container } from "@/components/ui/container";
 
@@ -26,14 +27,14 @@ export function HomeServices() {
                 <h3>{service.title}</h3>
                 <p>{service.description}</p>
                 <p className="service-details">{service.details}</p>
-                <Link className="text-link service-link" href={`/services#${service.id}`} aria-label={`Explore ${service.title.toLowerCase()}`}>Explore this service <span aria-hidden="true">↗</span></Link>
+                <Link className="text-link service-link" href={`/services#${service.id}`} aria-label={`Explore this service: ${service.title}`}>Explore this service <ArrowIcon /></Link>
               </div>
             </article>
           ))}
         </div>
         <div className="services-footer">
           <p>Not sure what your garment needs? Start with a conversation.</p>
-          <Link href="/services" className="text-link">View all services <span aria-hidden="true">↗</span></Link>
+          <Link href="/services" className="text-link">View all services <ArrowIcon /></Link>
         </div>
       </Container>
     </section>

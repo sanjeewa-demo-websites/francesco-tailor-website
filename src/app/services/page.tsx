@@ -1,3 +1,4 @@
+import { ArrowIcon } from "@/components/ui/icons";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -32,8 +33,8 @@ export default function ServicesPage() {
               <h1 id="services-title">Clothes that<br /> fit <em>beautifully.</em></h1>
               <p>Considered alterations, clothing repairs and personal fittings. Find the right service for the clothes you already love.</p>
               <div className={styles.actions}>
-                <ButtonLink href="/contact#enquiry">Request a quote <span aria-hidden="true">↗</span></ButtonLink>
-                <a className="text-link" href="#services-list">Explore services <span aria-hidden="true">↓</span></a>
+                <ButtonLink href="/contact#enquiry">Request a quote <ArrowIcon /></ButtonLink>
+                <a className="text-link" href="#services-list">Explore services <ArrowIcon direction="down" /></a>
               </div>
             </div>
             <figure className={styles.heroFigure}>
@@ -48,8 +49,8 @@ export default function ServicesPage() {
 
       <nav className={styles.jumpNav} aria-label="Service categories">
         <Container className={styles.jumpGrid}>
-          {services.map(service => <a href={`#${service.id}`} key={service.id}><span aria-hidden="true">{service.number}</span>{service.shortTitle}<span aria-hidden="true" className={styles.jumpArrow}>↓</span></a>)}
-          <a href="#pricing"><span aria-hidden="true">04</span>Quotations<span aria-hidden="true" className={styles.jumpArrow}>↓</span></a>
+          {services.map(service => <a href={`#${service.id}`} key={service.id}><span aria-hidden="true">{service.number}</span>{service.shortTitle}<ArrowIcon direction="down" className={styles.jumpArrow} /></a>)}
+          <a href="#pricing"><span aria-hidden="true">04</span>Quotations<ArrowIcon direction="down" className={styles.jumpArrow} /></a>
         </Container>
       </nav>
 
@@ -74,11 +75,11 @@ export default function ServicesPage() {
                 <p className={styles.listLabel}>Examples to discuss</p>
                 <ul className={styles.exampleList}>{service.examples.map(example => <li key={example}>{example}</li>)}</ul>
                 <p className={styles.advice}><strong>For your fitting</strong> {service.advice}</p>
-                <ButtonLink href={`/contact?service=${service.id}#enquiry`} variant="outline">Enquire about this service <span aria-hidden="true">↗</span></ButtonLink>
+                <ButtonLink href={`/contact?service=${service.id}#enquiry`} variant="outline" ariaLabel={`Enquire about this service: ${service.title}`}>Enquire about this service <ArrowIcon /></ButtonLink>
               </div>
             </article>
           ))}
-          <div className={styles.collectionFooter}><p className={styles.disclosure}>Illustrative photography and service examples. Confirm the actual scope of work with the shop.</p><Link href="/our-work" className="text-link">Explore tailoring craftsmanship <span aria-hidden="true">↗</span></Link></div>
+          <div className={styles.collectionFooter}><p className={styles.disclosure}>Illustrative photography and service examples. Confirm the actual scope of work with the shop.</p><Link href="/our-work" className="text-link">Explore tailoring craftsmanship <ArrowIcon /></Link></div>
         </Container>
       </section>
 
@@ -88,7 +89,7 @@ export default function ServicesPage() {
             <p className="eyebrow">QUOTATIONS & TIMING</p>
             <h2 id="quote-title">The right work, at the right price.</h2>
             <p className={styles.bodyCopy}>Every garment is different. A price is best agreed after the tailor has seen its fabric, construction and fit. No fixed rates or guaranteed turnaround times are advertised here.</p>
-            <ButtonLink href="/contact#enquiry">Ask for a quotation <span aria-hidden="true">↗</span></ButtonLink>
+            <ButtonLink href="/contact#enquiry">Ask for a quotation <ArrowIcon /></ButtonLink>
           </div>
           <ol className={styles.quoteSteps}>
             <li><span>01</span><div><h3>Bring your garment</h3><p>Show the tailor what needs adjusting or repairing.</p></div></li>
@@ -115,8 +116,8 @@ export default function ServicesPage() {
           <div><p className="eyebrow">VISIT THE SHOP</p><h2 id="services-contact-title">Let’s find your fit.</h2><p>Discuss your garment, what you would like to change and when you need it.</p></div>
           <div className={styles.contactActions}>
             <address>{site.address}</address>
-            <ButtonLink href="/contact#visit" className="visit-primary">Contact & opening hours <span aria-hidden="true">↗</span></ButtonLink>
-            <a className="button-link visit-secondary" href={site.phoneHref}>Call the shop <span aria-hidden="true">↗</span></a>
+            <ButtonLink href="/contact#visit" className="visit-primary">Contact & opening hours <ArrowIcon /></ButtonLink>
+            <a className="button-link visit-secondary" href={site.phoneHref}>Call the shop <ArrowIcon /></a>
           </div>
         </Container>
       </section>
