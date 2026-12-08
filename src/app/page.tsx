@@ -1,69 +1,56 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import { Container } from "@/components/ui/container";
+import { ButtonLink } from "@/components/ui/button-link";
+import { SectionHeading } from "@/components/ui/section-heading";
+import { site } from "@/lib/site";
+
+const sections = [
+  { id: "services", label: "01 / Services", title: "Alterations & tailoring", description: "Considered adjustments for suits, jackets, trousers and everyday garments." },
+  { id: "pricing", label: "02 / Pricing", title: "An individual approach", description: "A quotation depends on the garment and the work involved. A verified price guide will be added with the studio’s approval." },
+  { id: "work", label: "03 / Our work", title: "The finer details", description: "A space for selected tailoring and repair projects, with photographs approved by the studio." },
+  { id: "about", label: "04 / About", title: "Independent craftsmanship", description: "A personal approach to clothing alterations in the heart of Soho." },
+] as const;
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.tsx</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <>
+      <section className="foundation-intro">
+        <Container className="foundation-grid">
+          <div className="foundation-copy">
+            <p className="eyebrow">SOHO, LONDON <span aria-hidden="true">/</span> TAILORING & ALTERATIONS</p>
+            <h1>Good clothes deserve<br className="desktop-break" /> a better fit.</h1>
+            <p className="intro-description">Thoughtful alterations and personal craftsmanship. A contemporary website concept for an independent London tailor.</p>
+            <div className="foundation-actions">
+              <ButtonLink href="#services">Explore services <span aria-hidden="true">↗</span></ButtonLink>
+              <ButtonLink href="#contact" variant="outline">Visit the studio</ButtonLink>
+            </div>
+          </div>
+          <div className="foundation-panel" aria-hidden="true">
+            <span className="panel-label">F / T</span>
+            <svg viewBox="0 0 320 300" fill="none">
+              <path d="M98 21 65 49 24 77 48 182 85 171 90 276 232 276 237 171 272 182 296 77 255 49 222 21 160 46Z" stroke="currentColor" strokeWidth="1"/>
+              <path d="M98 21 141 102l19-56 19 56 43-81M65 49l52 81-27 146M255 49l-52 81 29 146M160 46v230M119 149h-27M201 149h27M48 182l37-11M237 171l35 11" stroke="currentColor" strokeWidth="1" strokeDasharray="5 5"/>
+              <path d="M99 226h36m50 0h36M155 142h10m-10 35h10m-10 35h10" stroke="currentColor" strokeWidth="1.2"/>
+            </svg>
+            <span className="panel-caption">Form · fit · finish</span>
+          </div>
+        </Container>
+      </section>
+      <section className="foundation-sections" aria-label="Homepage section preview">
+        <Container className="section-grid">
+          {sections.map((section) => (
+            <article id={section.id} key={section.id} className="foundation-section">
+              <SectionHeading eyebrow={section.label}>{section.title}</SectionHeading>
+              <p>{section.description}</p>
+            </article>
+          ))}
+        </Container>
+      </section>
+      <section id="contact" className="foundation-contact">
+        <Container className="contact-inner">
+          <SectionHeading eyebrow="05 / Visit the studio">In the heart of Soho.</SectionHeading>
+          <div><p>{site.address}</p><p className="concept-notice">Contact and quotation functionality will be connected only with the business’s approval.</p></div>
+        </Container>
+      </section>
+    </>
   );
 }
