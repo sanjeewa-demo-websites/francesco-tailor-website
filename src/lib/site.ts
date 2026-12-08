@@ -3,7 +3,7 @@ export const site = {
   location: "Soho, London",
   address: "46 Berwick Street, London W1F 8SG",
   description: "Tailoring, alterations and repairs in the heart of Soho.",
-  conceptNotice: "Independent website concept — not the official Francesco Tailor website.",
+  conceptNotice: "Independent website concept — not the official Francesco Tailor website. Illustrative photography.",
 } as const;
 
 export const navigation = [
