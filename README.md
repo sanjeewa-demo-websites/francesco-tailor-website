@@ -19,7 +19,7 @@ Open http://localhost:3000.
 - Libre Caslon Display and DM Sans, served locally through Fontsource.
 - Shared responsive header, footer, wordmark, buttons, container and section headings.
 - Site information in `src/lib/site.ts`.
-- Services and pricing link to the dedicated Services page; Our Work links to the dedicated portfolio. About and Contact still use homepage section anchors until their pages are built.
+- Services and pricing link to the dedicated Services page; Our Work links to the dedicated portfolio. About links to the dedicated studio introduction. Contact still uses the homepage section anchor until its page is built.
 - No database, CMS, booking or payment integration; no live submissions.
 - The concept is explicitly labelled and marked noindex pending owner approval.
 
@@ -39,6 +39,10 @@ The dedicated `/services` page presents three service categories, garment-specif
 
 The dedicated `/our-work` page pairs illustrative finished-garment photographs with corresponding fitting and repair images, grouped into three craftsmanship categories. Each category links to its relevant service. These are illustrative techniques, not real customer projects or before-and-after photographs.
 
+## About
+
+The dedicated `/about` page introduces the shop, its Soho location, the fitting experience and garment care. It uses illustrative workshop photography and the supplied listing snapshot, without inventing owner biographies, history, credentials or years of experience.
+
 ## Next
 
-Build the About page. Full browser-based visual and interaction checks remain part of the final quality assurance stage.
+Build the Contact and enquiries page. Full browser-based visual and interaction checks remain part of the final quality assurance stage.
