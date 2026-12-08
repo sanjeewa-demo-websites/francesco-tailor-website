@@ -22,7 +22,7 @@ export const navigation = [
   { label: "Home", href: "/" },
   { label: "Services", href: "/services" },
   { label: "Pricing", href: "/services#pricing" },
-  { label: "Our work", href: "/#work" },
+  { label: "Our work", href: "/our-work" },
   { label: "About", href: "/#about" },
   { label: "Contact", href: "/#contact" },
 ] as const;

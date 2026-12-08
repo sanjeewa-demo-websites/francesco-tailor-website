@@ -41,7 +41,8 @@
 .exampleList li::before { content: ""; width: 13px; height: 1px; background: var(--brass); flex-shrink: 0; align-self: center; }
 .advice { border-left: 1px solid var(--brass); padding-left: 14px; color: var(--muted); font-size: 14px; margin: 23px 0; line-height: 1.65; }
 .advice strong { display: block; color: var(--heritage); font-weight: 600; font-size: 13px; margin-bottom: 3px; }
-.disclosure { color: var(--muted); font-size: 12px; border-top: 1px solid var(--line); padding-top: 16px; }
+.collectionFooter { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; border-top: 1px solid var(--line); padding-top: 16px; }
+.disclosure { color: var(--muted); font-size: 12px; max-width: 650px; }
 .pricing { background: #eae3d7; }
 .pricingGrid, .faqGrid, .contactGrid { display: grid; grid-template-columns: minmax(0,.95fr) minmax(0,1.05fr); align-items: start; gap: clamp(32px,6vw,88px); }
 .bodyCopy { margin: 20px 0 24px; }

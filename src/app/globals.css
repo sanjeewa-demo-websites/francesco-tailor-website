@@ -205,7 +205,10 @@ h1,h2 { font-family: var(--font-heading); font-weight: 400; color: var(--heritag
 .work-item figcaption { padding-top: 18px; }
 .work-category { color: #78603f; font-size: 11px; letter-spacing: .06em; font-weight: 600; margin-bottom: 6px; }
 .work-item h3 { font-size: clamp(1.6rem,2.3vw,2.3rem); }
-.work-disclosure { font-size: 11px; color: var(--muted); margin-top: 24px; }
+.work-item h3 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.work-item h3 a span { font: 500 13px/1 var(--font-body); vertical-align: middle; }
+.work-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; margin-top: 28px; }
+.work-disclosure { font-size: 12px; color: var(--muted); max-width: 650px; }
 .home-reputation { padding-block: var(--section-space); border-bottom: 1px solid var(--line); }
 .reputation-grid, .pricing-grid, .faq-grid { display: grid; grid-template-columns: .95fr 1.05fr; gap: clamp(34px,6vw,90px); align-items: start; }
 .reputation-summary, .reputation-themes, .pricing-copy, .pricing-list, .faq-grid > div { min-width: 0; }

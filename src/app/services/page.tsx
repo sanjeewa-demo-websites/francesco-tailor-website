@@ -78,7 +78,7 @@ export default function ServicesPage() {
               </div>
             </article>
           ))}
-          <p className={styles.disclosure}>Illustrative photography and service examples. Confirm the actual scope of work with the shop.</p>
+          <div className={styles.collectionFooter}><p className={styles.disclosure}>Illustrative photography and service examples. Confirm the actual scope of work with the shop.</p><Link href="/our-work" className="text-link">Explore tailoring craftsmanship <span aria-hidden="true">↗</span></Link></div>
         </Container>
       </section>
 
